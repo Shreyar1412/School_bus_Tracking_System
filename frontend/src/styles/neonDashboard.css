@@ -1,0 +1,75 @@
+/* ✅ FULL BACKGROUND OVERLAY */
+.neon-bg {
+  background: radial-gradient(
+    circle at top,
+    rgba(0, 255, 255, 0.12),
+    rgba(0, 0, 0, 0.95)
+  );
+}
+
+/* ✅ MAIN GLASS CARD */
+.neon-card {
+  background: linear-gradient(
+    135deg,
+    rgba(10, 30, 45, 0.78),
+    rgba(5, 15, 30, 0.92)
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(0, 255, 255, 0.45);
+  box-shadow:
+    0 0 25px rgba(0, 255, 255, 0.25),
+    inset 0 0 18px rgba(0, 255, 255, 0.15);
+}
+
+/* ✅ HOVER GLOW */
+.neon-card:hover {
+  box-shadow:
+    0 0 40px rgba(0, 255, 255, 0.6),
+    inset 0 0 22px rgba(0, 255, 255, 0.25);
+}
+
+/* ✅ HEADINGS */
+.neon-title {
+  color: #5de6ff;
+  letter-spacing: 1px;
+  text-shadow:
+    0 0 6px rgba(0, 255, 255, 0.8),
+    0 0 15px rgba(0, 255, 255, 0.45);
+}
+
+/* ✅ BUTTONS */
+.neon-btn {
+  background: linear-gradient(135deg, #19e9ff, #04bcd4);
+  color: black;
+  font-weight: 600;
+  border-radius: 14px;
+  padding: 10px 22px;
+  box-shadow:
+    0 0 20px rgba(0, 255, 255, 0.6),
+    inset 0 0 8px rgba(255, 255, 255, 0.25);
+  transition: 0.3s;
+}
+
+.neon-btn:hover {
+  box-shadow:
+    0 0 40px rgba(0, 255, 255, 0.9),
+    inset 0 0 14px rgba(255, 255, 255, 0.45);
+  transform: scale(1.05);
+}
+
+/* ✅ INPUT */
+.neon-input {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  border: 1px solid rgba(0, 255, 255, 0.55);
+  border-radius: 12px;
+  padding: 12px;
+  color: white;
+  outline: none;
+}
+
+.neon-input:focus {
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.85);
+}
